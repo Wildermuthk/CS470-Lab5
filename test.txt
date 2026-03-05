@@ -1,0 +1,5 @@
+Hello, my name is Katelyn Wildermuth.
+
+I am a computer science student passionate about learning.
+This project is to create a file system library in C.
+I hope you find my implementation useful!
